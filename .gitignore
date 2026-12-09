@@ -1,0 +1,30 @@
+# Godot
+.godot/
+*.translation
+.import/
+export_credentials.cfg
+*.tmp
+
+# Builds
+builds/*
+!builds/.gitkeep
+
+# LDtk backups and autosaves
+levels/ldtk/**/backups/
+*.ldtk.bak
+
+# Aseprite / art tool temp
+*.ase-autosave
+*.kra~
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code local-only settings
+.claude/settings.local.json
+
+# Secrets
+.env
+.env.*
